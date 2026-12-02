@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="/kv-theme.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8fafc">
+  <title>Undervalued Stocks: 6-Month Report Card | KashVector</title>
+  <link rel="canonical" href="https://kashvector.com/articles/undervalued-stocks-6-month-report-card/">
+  <meta property="og:title" content="Undervalued Stocks: 6-Month Report Card | KashVector">
+  <meta property="og:description" content="Can you still find undervalued stocks in a volatile market? Our S&amp;P 500 screen: +21.0% in six months vs −3.8% for the index, plus all six screens.">
+  <meta property="og:url" content="https://kashvector.com/articles/undervalued-stocks-6-month-report-card/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KashVector">
+  <meta property="og:image" content="https://kashvector.com/articles/undervalued-stocks-6-month-report-card/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Undervalued Stocks 6-Month Report Card: S&amp;P 500 screen paper portfolio +21.0% vs index −3.8%">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Undervalued Stocks: 6-Month Report Card | KashVector">
+  <meta name="twitter:description" content="Can you still find undervalued stocks in a volatile market? Our S&amp;P 500 screen: +21.0% in six months vs −3.8% for the index, plus all six screens.">
+  <meta name="twitter:image" content="https://kashvector.com/articles/undervalued-stocks-6-month-report-card/og-card.png">
+  <meta name="description" content="Can you still find undervalued stocks in a volatile market? Our S&amp;P 500 screen: +21.0% in six months vs −3.8% for the index, plus all six screens.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/brand.css">
+  <link rel="stylesheet" href="../article.css">
+  <link rel="icon" type="image/svg+xml" href="/logo.svg">
+  <script defer src="/kv-video.js"></script>
+  <style>
+    .article-body a:not(.article-cta),
+    .article-body a:not(.article-cta):visited { color: #15803d; text-decoration: none; }
+    .article-body a:not(.article-cta):hover { color: #166534; text-decoration: underline; }
+    html.dark .article-body a:not(.article-cta),
+    html.dark .article-body a:not(.article-cta):visited { color: #34d399; }
+    html.dark .article-body a:not(.article-cta):hover { color: #6ee7b7; }
+
+    /* Hero */
+    .hero-as-at { text-align: center; font-size: 0.72rem; font-weight: 700; color: var(--kv-muted); text-transform: uppercase; letter-spacing: 0.06em; margin: 4px 0 10px; }
+    .hero-stat-row { display: flex; gap: 14px; margin: 8px 0 8px; }
+    .hero-stat-card { flex: 1; background: var(--kv-card); border: 1px solid var(--kv-border); border-radius: 12px; padding: 18px 16px; text-align: center; }
+    .hero-stat-mkt { font-size: 0.72rem; font-weight: 700; color: var(--kv-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
+    .hero-stat-value { font-size: 2.1rem; font-weight: 800; line-height: 1.1; color: var(--kv-text); }
+    .hero-stat-value.pos { color: #15803d; }
+    .hero-stat-value.neg { color: #dc2626; }
+    html.dark .hero-stat-value.pos { color: #22c55e; }
+    html.dark .hero-stat-value.neg { color: #ef4444; }
+    .hero-stat-vs { font-size: 0.82rem; color: var(--kv-muted); margin-top: 4px; }
+    .hero-stat-caption { text-align: center; font-size: 0.85rem; color: var(--kv-muted); margin: 2px 0 22px; font-style: italic; }
+    @media (max-width: 480px) { .hero-stat-row { flex-direction: column; } }
+
+    /* Scoreboard + tables */
+    .tbl-wrap { overflow-x: auto; margin: 14px 0 24px; border-radius: 10px; border: 1px solid var(--kv-border); }
+    .tbl { width: 100%; border-collapse: collapse; font-size: 0.82rem; min-width: 540px; }
+    .tbl th { background: var(--kv-card-2); padding: 9px 10px; text-align: left; font-weight: 600; color: var(--kv-muted); border-bottom: 2px solid var(--kv-border); line-height: 1.35; }
+    .tbl th.num, .tbl td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .tbl td { padding: 8px 10px; border-bottom: 1px solid var(--kv-border); color: var(--kv-muted); line-height: 1.4; }
+    .tbl tr:last-child td { border-bottom: none; }
+    .tbl td.tk { color: var(--kv-text); font-weight: 600; }
+    .tbl td.tk a { font-weight: 600; }
+    .tbl .sub { display: block; font-size: 0.72rem; font-weight: 400; color: var(--kv-muted); }
+    .pill { display: inline-block; min-width: 58px; text-align: center; padding: 2px 8px; border-radius: 999px; font-weight: 700; font-size: 0.78rem; color: #fff; }
+    .pill.g { background: #15803d; } .pill.a { background: #b45309; } .pill.r { background: #dc2626; }
+    td.pos { color: #15803d !important; font-weight: 700; } td.neg { color: #dc2626 !important; font-weight: 700; }
+    html.dark td.pos { color: #22c55e !important; } html.dark td.neg { color: #f87171 !important; }
+    .young { display: inline-block; font-size: 0.64rem; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-left: 4px; text-transform: uppercase; background: color-mix(in srgb, var(--kv-accent) 16%, var(--kv-card)); color: #a16207; vertical-align: middle; }
+    html.dark .young { color: #fbbf24; }
+
+    /* Insight box */
+    .insight-box { background: var(--kv-card); border: 1px solid var(--kv-border); border-left: 3px solid var(--kv-accent); border-radius: 0 8px 8px 0; padding: 16px 20px; margin: 4px 0 26px; }
+    .insight-box p { font-size: 0.88rem !important; color: var(--kv-muted) !important; margin-bottom: 10px !important; line-height: 1.65 !important; }
+    .insight-box p:last-child { margin-bottom: 0 !important; }
+    .insight-box strong { color: var(--kv-text); }
+
+    /* Chart */
+    .chart-card { background: var(--kv-card); border: 1px solid var(--kv-border); border-radius: 12px; padding: 14px 12px 10px; margin: 6px 0 22px; }
+    .rc-chart { display: block; width: 100%; height: auto; }
+    .rc-grid { stroke: var(--kv-border); stroke-width: 1; }
+    .rc-zero { stroke: var(--kv-muted); stroke-width: 1; stroke-dasharray: 4 4; opacity: 0.6; }
+    .rc-ax { fill: var(--kv-muted); font-size: 11px; }
+    .rc-line-p { fill: none; stroke: #d98e12; stroke-width: 2.5; stroke-linejoin: round; }
+    .rc-line-i { fill: none; stroke: #12335e; stroke-width: 2; stroke-linejoin: round; opacity: 0.85; }
+    html.dark .rc-line-i { stroke: #a3bfed; }
+    .rc-dot-p { fill: #d98e12; } .rc-dot-i { fill: #12335e; } html.dark .rc-dot-i { fill: #a3bfed; }
+    .rc-lab { fill: var(--kv-text); font-size: 11px; font-weight: 600; }
+    .rc-end-p { fill: #b45309; font-size: 13px; font-weight: 800; } html.dark .rc-end-p { fill: #fbbf24; }
+    .rc-end-i { fill: #12335e; font-size: 13px; font-weight: 800; } html.dark .rc-end-i { fill: #a3bfed; }
+    .chart-legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.8rem; color: var(--kv-muted); margin: 4px 6px 0; }
+    .chart-legend span::before { content: ""; display: inline-block; width: 18px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+    .chart-legend .lp::before { background: #d98e12; } .chart-legend .li::before { background: #12335e; }
+    html.dark .chart-legend .li::before { background: #a3bfed; }
+    .try-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 12px 0 18px; }
+    .try-card { background: var(--kv-card); border: 1px solid var(--kv-border); border-radius: 12px; padding: 16px 18px; }
+    .try-card h3 { margin: 0 0 6px; font-size: 1rem; color: var(--kv-primary); }
+    .try-card p { font-size: 0.88rem !important; margin: 0 0 8px !important; color: var(--kv-muted) !important; }
+    .try-card .kv-video-link { margin-left: -12px; }
+    .screen-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 22px; padding: 0; list-style: none; }
+    .screen-links li { margin: 0; }
+    .screen-links a { display: inline-block; padding: 7px 14px; border: 1px solid var(--kv-border); border-radius: 999px; background: var(--kv-card); font-weight: 600; font-size: 0.88rem; }
+    .chart-caption { font-size: 0.78rem; color: var(--kv-muted); margin: 8px 6px 0; line-height: 1.5; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Undervalued Stocks: 6-Month Report Card — Six Screens, and a Closer Look at the S&P 500",
+    "datePublished": "2026-12-02",
+    "author": { "@type": "Organization", "name": "KashVector" },
+    "publisher": { "@type": "Organization", "name": "KashVector", "url": "https://kashvector.com" },
+    "url": "https://kashvector.com/articles/undervalued-stocks-6-month-report-card/",
+    "description": "Can you still find undervalued stocks in a volatile market? Our S&P 500 screen: +21.0% in six months vs −3.8% for the index, plus all six screens.",
+    "image": "https://kashvector.com/articles/undervalued-stocks-6-month-report-card/og-card.png"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is being tracked in this report card?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A hypothetical $10,000 paper portfolio for each of our six undervalued screens, split equally across the 20 stocks the screen ranks most undervalued each week. A stock that drops off the list is sold at that week's price and replaced by the next one. The same mechanical rule runs every week, with no manual picking."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this a real fund, and can I invest in it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. KashVector does not manage money, hold an AFSL or offer any investable product. This is a paper exercise showing what a mechanical valuation screen would have returned, and it is not a recommendation to buy, sell or hold any of the stocks named."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do some screens have less than six months of results?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Nikkei 225 and KOSPI 200 screens started in July 2026, and the Europe screen restarted on 7 October 2026 when it moved to the full STOXX Europe 600 list. Their results are shown with their own start dates and should be read as shorter samples."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is the next report card?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "At the nine-month mark, in early March 2027, whatever the results are by then. Six months is short-term for investing, so each report card adds to a longer record rather than settling anything."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this article financial advice?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. This article is general information only and reports the historical output of a mechanical valuation model. It is not financial advice, and past performance is not an indicator of future results."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div id="kv-nav-placeholder" style="height:41px"></div>
+  <script src="/kv-nav.js"></script>
+  <script src="/kv-footer.js"></script>
+  <script src="/kv-banner.js"></script>
+
+  <main>
+    <article class="article-body">
+
+      <div class="article-breadcrumb">
+        <a href="/articles/">← Articles</a>
+      </div>
+
+      <h1 class="article-headline">Undervalued Stocks: 6-Month Report Card — Six Screens, and a Closer Look at the S&amp;P 500</h1>
+      <div class="article-byline">KashVector &nbsp;·&nbsp; 2 December 2026 &nbsp;·&nbsp; 9 min read &nbsp;·&nbsp; Report Card #2 (<a href="/articles/undervalued-stocks-3-month-report-card/">#1 was at 3 months</a>)</div>
+      <p class="kv-video-row" style="text-align:left;margin:2px 0 6px -12px;"><a class="kv-video-link" data-kv-video="-GarZOGjuiU" data-title="Free Stock Evaluator: value any stock in one view" href="https://youtu.be/-GarZOGjuiU" target="_blank" rel="noopener">Watch a quick tutorial on how to value a stock here</a></p>
+      <p class="article-ai-note"><strong>A note on authorship:</strong> The research, analysis, and opinions in this article are the author's own. Claude (Anthropic's AI) assisted with drafting and editing the prose.</p>
+
+      <div class="hero-as-at">As at 27 November 2026</div>
+      <div class="hero-stat-row">
+        <div class="hero-stat-card">
+          <div class="hero-stat-mkt">S&amp;P 500 screen, 6 months</div>
+          <div class="hero-stat-value pos">+21.0%</div>
+          <div class="hero-stat-vs">$10,000 → $12,103.84</div>
+        </div>
+        <div class="hero-stat-card">
+          <div class="hero-stat-mkt">S&amp;P 500 index, same dates</div>
+          <div class="hero-stat-value neg">−3.8%</div>
+          <div class="hero-stat-vs">down 11.5% from its October high at the worst point</div>
+        </div>
+      </div>
+      <div class="hero-stat-caption">A rough six months for markets. The screens still found undervalued stocks every week.</div>
+
+      <div class="article-summary">
+        <p>What this article covers:</p>
+        <ul>
+          <li>The report card for all six of our undervalued screens, each against its own index</li>
+          <li>How the S&amp;P 500 paper portfolio went up and down, week by week</li>
+          <li>The stocks that stayed on the S&amp;P 500 list longest, and the best and worst returns</li>
+          <li>Why we trust these valuations most in mature markets</li>
+        </ul>
+      </div>
+
+      <p>Three months ago we published our <a href="/articles/undervalued-stocks-3-month-report-card/">first report card</a> and promised to come back. Here is the six-month update, and this time it covers every screen we run. The rule hasn't changed: each week the screen values every stock in its index, the 20 with the largest margin of safety form a $10,000 paper portfolio, and any stock that drops off the list is sold at that week's price and replaced. Nobody picks, nobody overrides.</p>
+
+      <p>The six months from June to November were not calm. The S&amp;P 500 fell 8.6% in a single week in November, Japan's Nikkei is down 12% since our screen started and Korea's KOSPI is down 28%. The question worth asking is simple: <strong>in a market like that, can a mechanical valuation screen still find undervalued stocks?</strong></p>
+
+      <h2>The report card: all six screens</h2>
+
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead>
+            <tr><th>Screen</th><th>Running since</th><th class="num">Paper portfolio</th><th class="num">Index</th><th class="num">Difference</th><th class="num">Qualified this week</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="tk"><a href="/dcf/sp500-undervalued/">S&amp;P 500</a></td><td>4 Jun <span class="sub">6 months</span></td><td class="num"><span class="pill g">+21.0%</span></td><td class="num">−3.8% <span class="sub">S&amp;P 500</span></td><td class="num pos">+24.8 pts</td><td class="num">63 of 502</td></tr>
+            <tr><td class="tk"><a href="/dcf/nifty-undervalued/">NIFTY 500</a></td><td>5 Jun <span class="sub">6 months</span></td><td class="num"><span class="pill g">+11.0%</span></td><td class="num">+10.8% <span class="sub">NIFTY 50</span></td><td class="num">+0.2 pts</td><td class="num">26 of 501</td></tr>
+            <tr><td class="tk"><a href="/dcf/europe-undervalued/">Europe 600</a></td><td>7 Oct <span class="young">7 weeks</span></td><td class="num"><span class="pill g">+8.0%</span></td><td class="num">+1.8% <span class="sub">STOXX Europe 600</span></td><td class="num pos">+6.2 pts</td><td class="num">136 of 574</td></tr>
+            <tr><td class="tk"><a href="/dcf/nikkei-undervalued/">Nikkei 225</a></td><td>19 Jul <span class="young">4 months</span></td><td class="num"><span class="pill g">+6.8%</span></td><td class="num">−12.2% <span class="sub">Nikkei 225</span></td><td class="num pos">+19.0 pts</td><td class="num">38 of 225</td></tr>
+            <tr><td class="tk"><a href="/dcf/asx-undervalued/">ASX 300</a></td><td>4 Jun <span class="sub">6 months</span></td><td class="num"><span class="pill a">+1.0%</span></td><td class="num">+0.9% <span class="sub">ASX 200</span></td><td class="num">+0.1 pts</td><td class="num">42 of 298</td></tr>
+            <tr><td class="tk"><a href="/dcf/kospi-undervalued/">KOSPI 200</a></td><td>18 Jul <span class="young">4 months</span></td><td class="num"><span class="pill r">−12.9%</span></td><td class="num">−27.9% <span class="sub">KOSPI Composite</span></td><td class="num pos">+15.0 pts</td><td class="num">27 of 200</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p><strong>Every screen is at or ahead of its index, and every screen filled all 20 places this week.</strong> That second point matters as much as the first. In September, four of the six screens couldn't find 20 stocks that passed every test. This week each one found more than enough, from 26 in India to 136 in Europe. When prices fall, more companies trade below the value of their cash flows, and the screens pick that up.</p>
+
+      <p>Read the table with care, though. Three of the six (S&amp;P 500, ASX, NIFTY) have run the full six months. Nikkei and KOSPI started in July, and Europe restarted in October when we widened it to the full STOXX Europe 600, so seven weeks is all it has. KOSPI's portfolio lost money; it simply lost much less than a market that fell by more than a quarter.</p>
+
+      <div class="insight-box">
+        <p><strong>Beating an index is not the same as the values being right.</strong> A discounted cash flow model is only as good as the cash flows it is given. These models work best in mature, transparent markets: the US first, where our figures now come straight from companies' SEC filings, with Australia and Europe close behind.</p>
+        <p>In many Asian markets more of the cash flow sits where a standard data feed can't see it clearly: government-backed lenders (12 of NIFTY's top 20 were banks and lenders on 30 October, most of them state-owned), conglomerates whose companies own stakes in each other (common in Korea), related-party dealings and promoter share pledges (India). So the Nikkei and KOSPI results are encouraging, but we hold those valuations more loosely than the US ones, and a good six months there could be sector mix as much as accurate values.</p>
+      </div>
+
+      <p>Now for a closer look at the S&amp;P 500 screen, week by week.</p>
+
+      <h2>How the S&amp;P 500 portfolio went up and down</h2>
+
+      <div class="chart-card">
+        <svg class="rc-chart" viewBox="0 0 640 280" role="img" aria-label="S&amp;P 500 undervalued screen paper portfolio vs the S&amp;P 500 index, 4 June to 27 November 2026, both rebased to 0%. The portfolio ends at +21.0%, the index at −3.8%."><line x1="44" x2="628" y1="237.6" y2="237.6" class="rc-grid"/><text x="38" y="241.6" class="rc-ax" text-anchor="end">-10%</text><line x1="44" x2="628" y1="206.5" y2="206.5" class="rc-grid"/><text x="38" y="210.5" class="rc-ax" text-anchor="end">-5%</text><line x1="44" x2="628" y1="175.5" y2="175.5" class="rc-grid"/><text x="38" y="179.5" class="rc-ax" text-anchor="end">0%</text><line x1="44" x2="628" y1="144.4" y2="144.4" class="rc-grid"/><text x="38" y="148.4" class="rc-ax" text-anchor="end">+5%</text><line x1="44" x2="628" y1="113.4" y2="113.4" class="rc-grid"/><text x="38" y="117.4" class="rc-ax" text-anchor="end">+10%</text><line x1="44" x2="628" y1="82.3" y2="82.3" class="rc-grid"/><text x="38" y="86.3" class="rc-ax" text-anchor="end">+15%</text><line x1="44" x2="628" y1="51.3" y2="51.3" class="rc-grid"/><text x="38" y="55.3" class="rc-ax" text-anchor="end">+20%</text><line x1="44" x2="628" y1="20.2" y2="20.2" class="rc-grid"/><text x="38" y="24.2" class="rc-ax" text-anchor="end">+25%</text><text x="44.0" y="270" class="rc-ax" text-anchor="middle">Jun</text><text x="133.6" y="270" class="rc-ax" text-anchor="middle">Jul</text><text x="236.5" y="270" class="rc-ax" text-anchor="middle">Aug</text><text x="339.3" y="270" class="rc-ax" text-anchor="middle">Sep</text><text x="438.9" y="270" class="rc-ax" text-anchor="middle">Oct</text><text x="541.7" y="270" class="rc-ax" text-anchor="middle">Nov</text><line x1="44" x2="628" y1="175.5" y2="175.5" class="rc-zero"/><polyline class="rc-line-i" points="44.0,175.5 93.8,182.3 117.0,194.3 156.8,183.8 163.5,178.8 190.0,179.6 213.2,189.9 236.5,183.2 256.4,161.3 282.9,159.0 306.1,168.1 329.4,165.0 349.3,164.5 372.5,169.5 395.7,170.1 419.0,162.4 442.2,164.1 465.4,156.9 488.6,169.3 511.9,172.2 535.1,175.8 558.3,192.5 581.5,177.3 604.8,230.7 628.0,199.0"/><polyline class="rc-line-p" points="44.0,175.5 93.8,195.5 117.0,189.8 156.8,152.2 163.5,159.4 190.0,150.5 213.2,146.2 236.5,111.0 256.4,83.4 282.9,55.6 306.1,48.4 329.4,50.4 349.3,55.5 372.5,72.3 395.7,86.7 419.0,104.7 442.2,109.6 465.4,86.2 488.6,58.0 511.9,36.2 535.1,32.3 558.3,43.2 581.5,27.5 604.8,85.4 628.0,44.8"/><circle cx="581.5" cy="27.5" r="4" class="rc-dot-p"/><text x="575.5" y="19.5" class="rc-lab" text-anchor="end">Peak +23.8% (13 Nov)</text><circle cx="604.8" cy="230.7" r="4" class="rc-dot-i"/><text x="598.8" y="246.7" class="rc-lab" text-anchor="end">Index low −8.9% (20 Nov)</text><text x="628" y="36.8" class="rc-end-p" text-anchor="end">+21.0%</text><text x="628" y="215" class="rc-end-i" text-anchor="end">−3.8%</text></svg>
+        <div class="chart-legend"><span class="lp">Paper portfolio (incl. dividends)</span><span class="li">S&amp;P 500 index (price)</span></div>
+        <div class="chart-caption">Both lines start at 0% on 4 June 2026; weekly points to 27 November. Live chart: <a href="/dcf/sp500-undervalued/">kashvector.com/dcf/sp500-undervalued/</a></div>
+      </div>
+
+      <p>It wasn't a straight line up. The six months fall into four stretches:</p>
+      <ul>
+        <li><strong>June: a poor start.</strong> The portfolio was down 3.2% after two weeks, as four of the first 20 stocks (Adobe, Fox, Fox Class A and Autodesk) fell between 15% and 24% and left the list.</li>
+        <li><strong>July to August: the climb.</strong> From $9,770 at the end of June the portfolio rose to $12,047 by 22 August, while the index gained about 4%. Most of the six-month gain was made here.</li>
+        <li><strong>September: the give-back.</strong> Six weeks in a row of small losses took the portfolio from $12,047 to $11,060, an 8.2% fall from its high, its biggest of the six months.</li>
+        <li><strong>October to November: the storm.</strong> The portfolio recovered to a peak of $12,383 on 13 November. Then the week to 20 November hit everything: the index fell 8.6% and the portfolio 7.5%. Both bounced back the following week (+5.6% and +5.7%).</li>
+      </ul>
+
+      <p>In 7 of the 24 weeks the portfolio rose while the index fell. In the worst week it fell almost as hard as the market. An undervalued portfolio does not dodge a sell-off; what it did here was recover from each one from a higher base. Dividends added $51.51 along the way.</p>
+
+      <h2>The stocks that stayed longest</h2>
+
+      <p>The S&amp;P 500 list turns over quickly. 107 different companies have been on it, 142 holdings have come and gone, and the average stay was 22 days. A stock leaves when its price rises towards our value (its margin of safety shrinks), when new financials lower the value, or when another company simply ranks higher that week. These are the longest single stays:</p>
+
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Company</th><th>On the list</th><th class="num">Days</th><th class="num">Price change</th></tr></thead>
+          <tbody>
+            <tr><td class="tk">LDOS <span class="sub">Leidos</span></td><td>4 Sep → still held</td><td class="num">84</td><td class="num neg">−1.0%</td></tr>
+            <tr><td class="tk">MO <span class="sub">Altria</span></td><td>7 Aug → 23 Oct</td><td class="num">77</td><td class="num pos">+8.7%</td></tr>
+            <tr><td class="tk">PFE <span class="sub">Pfizer</span></td><td>4 Sep → 20 Nov</td><td class="num">77</td><td class="num neg">−3.7%</td></tr>
+            <tr><td class="tk">J <span class="sub">Jacobs Solutions</span></td><td>4 Jun → 7 Aug</td><td class="num">64</td><td class="num pos">+19.6%</td></tr>
+            <tr><td class="tk">BF-B <span class="sub">Brown-Forman</span></td><td>19 Jun → 22 Aug</td><td class="num">64</td><td class="num pos">+6.8%</td></tr>
+            <tr><td class="tk">DG <span class="sub">Dollar General</span></td><td>4 Sep → 6 Nov</td><td class="num">63</td><td class="num pos">+0.4%</td></tr>
+            <tr><td class="tk">UHS <span class="sub">Universal Health Services</span></td><td>4 Jun → 1 Aug</td><td class="num">58</td><td class="num pos">+15.4%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Some names keep coming back. Adobe has been added and removed five times (88 days on the list in all), and Intuit and Valero three times each. Pfizer and Dollar General both rejoined the list on 27 November, and Dollar General is now ranked first, with a 96% margin of safety.</p>
+
+      <h2>The best and worst returns</h2>
+
+      <p>Returns below are price changes from the week a stock joined the list to the week it left (completed stays only). Of the 142 completed holdings, 85 (60%) rose while on the list, and the average was +2.6%.</p>
+
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Best</th><th>On the list</th><th class="num">Return</th></tr></thead>
+          <tbody>
+            <tr><td class="tk">SNDK <span class="sub">Sandisk</span></td><td>7 Aug → 15 Aug</td><td class="num pos">+35.4%</td></tr>
+            <tr><td class="tk">CTSH <span class="sub">Cognizant</span></td><td>8 Jul → 1 Aug</td><td class="num pos">+26.0%</td></tr>
+            <tr><td class="tk">REGN <span class="sub">Regeneron</span></td><td>18 Jul → 22 Aug</td><td class="num pos">+23.3%</td></tr>
+            <tr><td class="tk">IBM</td><td>19 Jun → 8 Jul</td><td class="num pos">+22.9%</td></tr>
+            <tr><td class="tk">BAX <span class="sub">Baxter</span></td><td>26 Jun → 1 Aug</td><td class="num pos">+21.4%</td></tr>
+            <tr><td class="tk">MCK <span class="sub">McKesson</span></td><td>18 Sep → 6 Nov</td><td class="num pos">+21.3%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Worst</th><th>On the list</th><th class="num">Return</th></tr></thead>
+          <tbody>
+            <tr><td class="tk">ADBE <span class="sub">Adobe</span></td><td>4 Jun → 19 Jun</td><td class="num neg">−23.8%</td></tr>
+            <tr><td class="tk">FOXA <span class="sub">Fox Class A</span></td><td>4 Jun → 19 Jun</td><td class="num neg">−18.7%</td></tr>
+            <tr><td class="tk">FOX <span class="sub">Fox Class B</span></td><td>4 Jun → 19 Jun</td><td class="num neg">−18.3%</td></tr>
+            <tr><td class="tk">ADSK <span class="sub">Autodesk</span></td><td>4 Jun → 19 Jun</td><td class="num neg">−15.6%</td></tr>
+            <tr><td class="tk">INTU <span class="sub">Intuit</span></td><td>11 Sep → 25 Sep</td><td class="num neg">−14.2%</td></tr>
+            <tr><td class="tk">LYB <span class="sub">LyondellBasell</span></td><td>13 Nov → 20 Nov</td><td class="num neg">−13.3%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>None of the best six came from the first week; four of the worst six did, all bought on 4 June and sold two weeks later. Since the first report card, McKesson has joined the best list, and Intuit and LyondellBasell (caught in the 20 November sell-off) have joined the worst.</p>
+
+      <a class="article-cta" href="/dcf/sp500-undervalued/">
+        <span class="article-cta-label">See this week's list</span>
+        <span class="article-cta-text">The current top 20, updated weekly → Most Undervalued S&amp;P 500</span>
+      </a>
+
+      <h2>What this isn't</h2>
+
+      <ul>
+        <li><strong>Not a real fund.</strong> No money is invested; this is a hypothetical, equally weighted $10,000 tracked on paper against real prices.</li>
+        <li><strong>Not a recommendation.</strong> Every number here is the mechanical output of a valuation model reacting to prices and financial statements, not a view on any company.</li>
+        <li><strong>Not long enough to prove anything.</strong> Six months is short-term for investing. A good half-year can come from timing and sector mix as easily as from the model.</li>
+        <li><strong>Not free of real-world costs.</strong> Brokerage, spreads and tax would all take something off these returns.</li>
+      </ul>
+
+      <p><strong>The next report card comes at the nine-month mark, in early March 2027</strong>, whatever the numbers say by then.</p>
+
+      <h2>Try it yourself</h2>
+
+      <p>The screens run on the same valuation engine as our free tools, so you can check any stock on the list, or any other company, the same way.</p>
+
+      <div class="try-grid">
+        <div class="try-card">
+          <h3><a href="/evaluate/">Free Stock Evaluator</a></h3>
+          <p>One ticker, one view: the valuation model picked for that company, Bear / Base / Bull values, what the price assumes, and the value investing score.</p>
+          <p class="kv-video-row"><a class="kv-video-link" data-kv-video="-GarZOGjuiU" data-title="Free Stock Evaluator: value any stock in one view" href="https://youtu.be/-GarZOGjuiU" target="_blank" rel="noopener">Watch the Stock Evaluator tutorial (6 min)</a></p>
+        </div>
+        <div class="try-card">
+          <h3><a href="/dcf/">DCF Valuation tool</a></h3>
+          <p>Every assumption on a slider: growth, discount rate, terminal growth. See the value year by year and pressure-test what the price needs.</p>
+          <p class="kv-video-row"><a class="kv-video-link" data-kv-video="JEjlsfn0f6M" data-title="How to value a stock with a free DCF calculator" href="https://youtu.be/JEjlsfn0f6M" target="_blank" rel="noopener">Watch the DCF tutorial (6 min)</a></p>
+        </div>
+      </div>
+
+      <p>This week's undervalued lists, updated every week:</p>
+      <ul class="screen-links">
+        <li><a href="/dcf/sp500-undervalued/">S&amp;P 500</a></li>
+        <li><a href="/dcf/asx-undervalued/">ASX 300</a></li>
+        <li><a href="/dcf/europe-undervalued/">Europe 600</a></li>
+        <li><a href="/dcf/nikkei-undervalued/">Nikkei 225</a></li>
+        <li><a href="/dcf/kospi-undervalued/">KOSPI 200</a></li>
+        <li><a href="/dcf/nifty-undervalued/">NIFTY 500</a></li>
+      </ul>
+
+      <h2>Sources and methodology</h2>
+
+      <p><strong>Data:</strong> each screen's published weekly files (<code>portfolio-history.json</code>, <code>portfolio-value.json</code>, <code>sold.json</code>, <code>first-seen.json</code>, <code>rankings.json</code>), as at the 27 November 2026 refresh. Start dates: S&amp;P 500 and ASX 4 June, NIFTY 5 June, KOSPI 18 July, Nikkei 19 July, Europe 7 October 2026 (restarted on the wider STOXX Europe 600 list).</p>
+
+      <p><strong>Portfolio:</strong> $10,000 (or the local-currency equivalent) split equally across the week's top 20; each week a stock that leaves the list is sold at that week's price and the money is reinvested across the new list. Portfolio values include dividends received; the index figures are price only, so the comparison slightly favours the portfolio. Each screen is compared with the index it publishes: the NIFTY 500 screen with the NIFTY 50, the ASX 300 screen with the ASX 200, the KOSPI 200 screen with the KOSPI Composite.</p>
+
+      <p><strong>Stays and returns:</strong> a stock that leaves and later rejoins counts as a new stay. Per-stock returns are price changes only (no dividends). "Longest stays" counts calendar days of a single stay; a currently held stock is counted to 27 November.</p>
+
+      <div class="article-disclaimer">
+        This article is general information only and does not constitute financial advice. It reports the historical, mechanical output of a valuation screen on a hypothetical paper portfolio — not a real fund, not investment advice, and not a recommendation to buy, sell, or hold any security. Past performance is not an indicator of future results.
+      </div>
+
+    </article>
+
+    <section class="tool-info">
+      <div>
+        <h2>Frequently asked questions</h2>
+        <details class="faq-item">
+          <summary>What is being tracked in this report card?</summary>
+          <p>A hypothetical $10,000 paper portfolio for each of our six undervalued screens, split equally across the 20 stocks the screen ranks most undervalued each week. A stock that drops off the list is sold at that week's price and replaced by the next one. The same mechanical rule runs every week, with no manual picking.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is this a real fund, and can I invest in it?</summary>
+          <p>No. KashVector does not manage money, hold an AFSL or offer any investable product. This is a paper exercise showing what a mechanical valuation screen would have returned, and it is not a recommendation to buy, sell or hold any of the stocks named.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Why do some screens have less than six months of results?</summary>
+          <p>The Nikkei 225 and KOSPI 200 screens started in July 2026, and the Europe screen restarted on 7 October 2026 when it moved to the full STOXX Europe 600 list. Their results are shown with their own start dates and should be read as shorter samples.</p>
+        </details>
+        <details class="faq-item">
+          <summary>When is the next report card?</summary>
+          <p>At the nine-month mark, in early March 2027, whatever the results are by then. Six months is short-term for investing, so each report card adds to a longer record rather than settling anything.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is this article financial advice?</summary>
+          <p>No. This article is general information only and reports the historical output of a mechanical valuation model. It is not financial advice, and past performance is not an indicator of future results.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="/">← All KashVector tools</a>
+    &nbsp;·&nbsp;
+    <a href="/articles/">Articles</a>
+    &nbsp;·&nbsp;
+    <a href="/privacy-site.html">Privacy</a>
+  </footer>
+
+</body>
+</html>
